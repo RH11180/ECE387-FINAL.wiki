@@ -44,8 +44,8 @@ The second setting of sender and receiver should be the same
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/sender.jpg)
 
 ###Receiver
-https://github.com/RH11180/ECE387-FINAL/blob/master/prototype.jpg
-https://github.com/RH11180/ECE387-FINAL/blob/master/prototype%202.jpg
+![](https://github.com/RH11180/ECE387-FINAL/blob/master/prototype.jpg)
+![](https://github.com/RH11180/ECE387-FINAL/blob/master/prototype%202.jpg)
 
 #Code
 [Sender](https://github.com/RH11180/ECE387-FINAL/blob/master/rssisender.ino)
