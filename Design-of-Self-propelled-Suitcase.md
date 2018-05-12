@@ -1,0 +1,23 @@
+# Introduction 
+Does it bother you to pull a heavy suitcase when you are traveling long distances? Have you ever wanted the suitcase to follow you instead of pulling or pushing it? This project will liberate your hands and solve your long-distance travel problems.
+
+# Purpose 
+The project is aimed to design a prototype of self-propelled suitcase. The suitcase should be able to follow the user without pushing. The main components including two Arduino UNO boards, two Xbee-XB24C wireless modules, two Xbee explorer regulated shields, two HC-SR04 ultrasonic chips, Xbee USB adapters, two TIP 120 transistor and four motors. 
+
+# Function
+Ultrasonic chip will send a wave to the object that in front of the prototype and receive a reflection from the object. Through the time difference, the distance between the prototype and the object can be calculated. When the distance is bigger than the threshold in the code, motor will be activated to achieve the effect of following. 
+
+# How does it work 
+## HC-SR04 ultrasonic chip
+The role of this chip is to calculate the distance between the chip and the measured object by calculating the interval between sending and receiving ultrasonic waves. During the midterm project, I found the one disadvantage of this chip is that there are several numbers in a set of data that are not very accurate. This will lead to the measurement of the distance is not always accurate. In this project, I use two ultrasonic chips to reduce uncertainty. When the data they measure are close, the average value of the measured data will be used as a condition judgment by the program. When the difference between the measured data is large, the smaller data is read as the condition of the judgment.
+图
+
+## Xbee
+### shield for Xbee
+The shield for Xbee is Sparkfun XBee Explorer Regulated which has four pins on it, VCC, ground, digital in and digital out. 
+图
+### USB Adapter
+Xbee chip was connect to the computer using Xbee USB adapter 
+图·
+### Xbee wireless setting
+Using XCTU change the setting of both sender and receiver of the Xbee. They have to be in same channel and Pan ID. The CE of sender is coordinator and the CE of receiver is end device. They also have same interface data rate and both chips must be in API 2 mode.  
