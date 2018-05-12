@@ -13,16 +13,17 @@ Ultrasonic chip will send a wave to the object that in front of the prototype an
 The role of this chip is to calculate the distance between the chip and the measured object by calculating the interval between sending and receiving ultrasonic waves. During the midterm project, I found the one disadvantage of this chip is that there are several numbers in a set of data that are not very accurate. This will lead to the measurement of the distance is not always accurate. In this project, I use two ultrasonic chips to reduce uncertainty. When the data they measure are close, the average value of the measured data will be used as a condition judgment by the program. When the difference between the measured data is large, the smaller data is read as the condition of the judgment.
 
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/2ultrasonic.jpg)
-The image of two ultrasonic on the prototype. 
+Figure1 :The image of two ultrasonic on the prototype. 
 
 ## Xbee
 ### shield for Xbee
 The shield for Xbee is Sparkfun XBee Explorer Regulated which has four pins on it, VCC, ground, digital in and digital out. 
 ![](https://github.com/RH11180/ECE387-midterm/blob/master/xbee%26explorer.jpg)
-shield with Xbee on it
+Figure2 :shield with Xbee on it
 ### USB Adapter
 Xbee chip was connect to the computer using Xbee USB adapter 
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/usb%20adapter.jpg)
+Figure3 : USB adapter
 ### Xbee wireless setting
 Using XCTU change the setting of both sender and receiver of the Xbee. They have to be in same channel and Pan ID. 
 To let them actually talk to each other, you need to set the destination address high and low of one Xbee chip to the serial number high and low of the other Xbee chip. The source address of each Xbee chip should be unique. The receiver’s source address should be match the address on sender’s code. 
