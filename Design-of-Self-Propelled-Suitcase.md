@@ -61,6 +61,7 @@ https://youtu.be/z_j-UyJJMsM
 The current supply of the Arduino board is too low to drive motor, so using the TIP 120 (NPN) transistor which allow separated power supply for the motor. Arduino just control the transistor. 
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/tip120.png)
 Figure 12: TIP 120
+
 The ultrasonic chip sometimes gives abnormal numbers. Using the two ultrasonic chips to eliminate the error cause by the chip itself.
 
 ## Problems still exist
@@ -72,5 +73,9 @@ Replace the current motors by more accurate motors, such as those used on drones
 Adding GPS module to track the location of the suitcase. 
 
 # Conclusion
-
+The idea of self-propelled luggage was basically accomplished, but more questions were generated in the process of completing the idea. 
 # Reference
+Xbee-Arduino Guide :https://github.com/andrewrapp/xbee-arduino/wiki/Developers-Guide
+
+Xbee Library:https://github.com/andrewrapp/xbee-arduino
+
