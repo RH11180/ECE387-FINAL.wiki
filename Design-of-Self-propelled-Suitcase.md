@@ -24,4 +24,10 @@ shield with Xbee on it
 Xbee chip was connect to the computer using Xbee USB adapter 
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/usb%20adapter.jpg)
 ### Xbee wireless setting
-Using XCTU change the setting of both sender and receiver of the Xbee. They have to be in same channel and Pan ID. The CE of sender is coordinator and the CE of receiver is end device. They also have same interface data rate and both chips must be in API 2 mode.  
+Using XCTU change the setting of both sender and receiver of the Xbee. They have to be in same channel and Pan ID. 
+To let them actually talk to each other, you need to set the destination address high and low of one Xbee chip to the serial number high and low of the other Xbee chip. The source address of each Xbee chip should be unique. The receiver’s source address should be match the address on sender’s code. 
+![](https://github.com/RH11180/ECE387-FINAL/blob/master/sender%201.png)
+sender setting
+![](https://github.com/RH11180/ECE387-FINAL/blob/master/receiver%201.png)
+receiver setting
+
