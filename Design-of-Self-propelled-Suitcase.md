@@ -28,26 +28,28 @@ Figure3 : USB adapter
 Using XCTU change the setting of both sender and receiver of the Xbee. They have to be in same channel and Pan ID. 
 To let them actually talk to each other, you need to set the destination address high and low of one Xbee chip to the serial number high and low of the other Xbee chip. The source address of each Xbee chip should be unique. The receiver’s source address should be match the address on sender’s code. 
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/sender%201.png)
-sender setting
+Figure4 :sender setting
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/receiver%201.png)
-receiver setting
+Figure5 :receiver setting
 
 The CE of sender is coordinator and the CE of receiver is end device. They also have same interface data rate and both chips must be in API 2 mode.  
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/receiver%20and%20sender%202.png)
-The second setting of sender and receiver should be the same 
+Figure6 :The second setting of sender and receiver should be the same 
 ## The diagrams
 ### Sender
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/rssisender.png)
+Figure7 :diagram of sender
 ### Receiver
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/rssireceiver.png)
+Figure8 :diagram of receiver
 ## Real connection
 ### Sender
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/sender.jpg)
-
+Figure9 :actual picture of sender
 ### Receiver
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/prototype.jpg)
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/prototype%202.jpg)
-
+Figure10&11 :actual picture of receiver
 # Code
 [Sender](https://github.com/RH11180/ECE387-FINAL/blob/master/rssisender.ino)
 
