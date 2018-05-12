@@ -57,6 +57,18 @@ Figure10&11 :actual picture of receiver
 # Demo
 https://youtu.be/z_j-UyJJMsM
 # Problems
+## Solved Problems
+The current supply of the Arduino board is too low to drive motor, so using the TIP 120 (NPN) transistor which allow separated power supply for the motor. Arduino just control the transistor. 
+The ultrasonic chip sometimes gives abnormal numbers. Using the two ultrasonic chips to eliminate the error cause by the chip itself.
+
+## Problems still exist
+Although the four wheels are driven by four motors but speed of four wheel are nuances. I think is because of the torque of four motors is not fully distributed, especially when some weight was added on the prototype or running on rough terrain. 
+The signal strength of the Xbee varies on different environment. And whether there are objects blocking two Xbee modules.
+
 # Possible future modifications
+Replace the current motors by more accurate motors, such as those used on drones. 
+Adding GPS module to track the location of the suitcase. 
+
 # Conclusion
+
 # Reference
