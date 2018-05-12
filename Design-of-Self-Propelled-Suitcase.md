@@ -59,6 +59,8 @@ https://youtu.be/z_j-UyJJMsM
 # Problems
 ## Solved Problems
 The current supply of the Arduino board is too low to drive motor, so using the TIP 120 (NPN) transistor which allow separated power supply for the motor. Arduino just control the transistor. 
+![](https://github.com/RH11180/ECE387-FINAL/blob/master/tip120.png)
+Figure 12: TIP 120
 The ultrasonic chip sometimes gives abnormal numbers. Using the two ultrasonic chips to eliminate the error cause by the chip itself.
 
 ## Problems still exist
