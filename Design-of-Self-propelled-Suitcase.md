@@ -36,9 +36,9 @@ The CE of sender is coordinator and the CE of receiver is end device. They also 
 The second setting of sender and receiver should be the same 
 ## The diagrams
 ### Sender
-
+![](https://github.com/RH11180/ECE387-FINAL/blob/master/rssisender.png)
 ### Receiver
-
+![](https://github.com/RH11180/ECE387-FINAL/blob/master/rssireceiver.png)
 ## Real connection
 ### Sender
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/sender.jpg)
