@@ -30,4 +30,6 @@ To let them actually talk to each other, you need to set the destination address
 sender setting
 ![](https://github.com/RH11180/ECE387-FINAL/blob/master/receiver%201.png)
 receiver setting
-
+The CE of sender is coordinator and the CE of receiver is end device. They also have same interface data rate and both chips must be in API 2 mode.  
+![](https://github.com/RH11180/ECE387-FINAL/blob/master/receiver%20and%20sender%202.png)
+The second setting of sender and receiver should be the same 
